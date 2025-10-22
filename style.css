@@ -1,0 +1,189 @@
+/*-----------------------------------------------------------------------------------
+
+    Template Name: HTML 5 Exelple Template
+    Template URI: http://exampleURL.com
+    Description: This is the description of website
+    Author: Yeasin Arafat
+    Author URI: http://yeasinarafat.rf.gd
+    Version: 1.0
+-----------------------------------------------------------------------------------*/
+.container{
+    max-width: 1366px;
+}
+.main-area{
+    padding: 150px 0;
+    background: #E7E1D7;
+}
+.main-content {
+    position: relative;
+    width: min-content;
+}
+.main-img{
+    max-width: 550px;
+    margin: auto;
+}
+.single-service img {
+    position: absolute;
+    max-width: 110px;
+    transition: 0.3s;
+}
+.single-service img:hover {
+    transform: scale(1.2);
+}
+.single-service p {
+    position: absolute;
+    font-size: 15px;
+    line-height: 22px;
+    color: #000;
+    text-align: center;
+    display: none;
+}
+.single-service p.hover{
+    display: unset;
+}
+
+
+img.img-1 {
+    position: absolute;
+    top: 10%;
+    left: 41%;
+}
+img.img-2 {
+    top: 30%;
+    right: 8%;
+}
+img.img-3 {
+    top: 28%;
+    left: 16%;
+}
+img.img-4 {
+    top: 60%;
+    left: 12%;
+}
+img.img-5 {
+    top: 60%;
+    right: 10%;
+}
+img.img-6 {
+    bottom: 12%;
+    right: 42.5%;
+    max-width: 80px;
+}
+.content-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.show-hide-content {
+    text-align: center;
+    padding-top: 120px;
+}
+.show-hide-content h2 {
+    font-size: 35px;
+    font-weight: 700;
+    color: #244B53;
+}
+.show-hide-content > p {
+    font-size: 18px;
+    color: #244B53;
+    font-weight: 500;
+    padding-top: 20px;
+}
+.all-hidden-content {
+    padding-top: 80px;
+}
+.all-hidden-content strong {
+    color: #3ADDD1;
+    font-size: 26px;
+}
+.all-hidden-content p {
+    font-size: 18px;
+    padding-top: 10px;
+}
+.single-hiden-content{
+    display: none;
+}
+.single-service img{
+    cursor: pointer;
+}
+
+@media all and (max-width: 1366px){
+
+.container {
+    max-width: 1200px;
+}
+}
+
+@media all and (max-width: 1200px){
+
+    .container {
+        max-width: 1200px;
+    }
+    .content-wrapper {
+        grid-template-columns: repeat(1,1fr);
+    }
+    .main-content {
+        margin: auto;
+    }
+}
+
+@media all and (max-width: 768px){
+
+    .main-img {
+        max-width: 320px;
+    }
+.show-hide-content {
+    padding-top: 50px;
+}
+.show-hide-content h2 {
+    font-size: 25px;
+}
+.all-hidden-content strong {
+    font-size: 18px;
+}
+.all-hidden-content p {
+    font-size: 14px;
+    padding-top: 3px;
+    line-height: 20px;
+}
+.all-hidden-content {
+    padding-top: 30px;
+}
+.single-service img {
+    cursor: pointer;
+    transform: scale(.6);
+}
+img.img-1 {
+    top: 6%;
+    left: 33%;
+}
+img.img-3 {
+    top: 24%;
+    left: 11%;
+}
+img.img-4 {
+    top: 56%;
+    left: 4%;
+}
+img.img-6 {
+    bottom: 8%;
+    right: 37.5%;
+}
+img.img-2 {
+    top: 26%;
+    right: 1%;
+}
+img.img-5 {
+    top: 57%;
+    right: 3%;
+}
+.main-area {
+    padding: 80px 0;
+}
+.single-service img:hover {
+    transform: scale(.8);
+}
+
+
+
+
+}
